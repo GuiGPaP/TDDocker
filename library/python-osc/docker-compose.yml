@@ -1,0 +1,22 @@
+services:
+  osc-server:
+    build: .
+    user: "1001:1001"
+    ports:
+      - "${OSC_PORT:-7000}:7000/udp"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - OSC_SEND_PORT=${OSC_SEND_PORT:-7000}
+      - OSC_RECV_PORT=${OSC_RECV_PORT:-7001}
+      - TD_HOST=${TD_HOST:-host.docker.internal}
+    healthcheck:
+      test: ["CMD", "pgrep", "-f", "main.py"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: "0.5"
+    restart: unless-stopped

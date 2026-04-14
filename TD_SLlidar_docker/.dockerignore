@@ -1,0 +1,69 @@
+# Docker ignore file for security and build optimization
+
+# Version control
+.git
+.gitignore
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+.tox/
+venv/
+env/
+.env
+
+# Documentation and readme files
+*.md
+docs/
+README*
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+.tmp/
+*.tmp
+temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# TouchDesigner files (not needed in container)
+Touchdesigner/
+*.toe
+
+# Development and testing files
+test/
+tests/
+*_test.py
+*_spec.py
+
+# Local configuration files
+.env.local
+.env.development
+config.local.*
+
+# Build artifacts (will be generated in container)
+build/
+dist/
+*.egg-info/

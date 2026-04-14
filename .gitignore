@@ -30,3 +30,9 @@ Thumbs.db
 # Local env
 .env
 !.env.example
+
+# Claude Code local agent configs
+.claude/
+
+# Runtime sentinels (created by TDDocker watchdog)
+.td_shutdown
