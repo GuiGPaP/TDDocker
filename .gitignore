@@ -1,0 +1,32 @@
+# Generated Docker Compose overlay (regenerated on every run)
+td-overlay.yml
+Tests/td-overlay.yml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# TouchDesigner backups and caches
+Backup/
+TDImportCache/
+*.toeBackup
+TDDocker.[0-9]*.toe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local env
+.env
+!.env.example
